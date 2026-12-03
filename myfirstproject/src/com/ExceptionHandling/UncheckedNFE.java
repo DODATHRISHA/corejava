@@ -20,7 +20,7 @@ public class UncheckedNFE {
 			int total = num1 / num2;
 			System.out.println(total);
 		} catch (NumberFormatException e) {
-			System.err.println("invalid");
+			System.err.println("Cannot divide by zero");
 		} finally {
 			System.err.println("finally");
 		}
