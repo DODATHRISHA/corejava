@@ -13,8 +13,8 @@ public class UncheckedINF {
 			System.out.println("enter a array number");
 			int index = sc.nextInt();
 			a[index] = 4;
-//		} catch (Exception e) {
-//			System.err.println("invalid");
+		} catch (ArrayIndexOutOfBoundsException e) {
+			System.err.println("invalid");
 		} finally {
 			System.err.println("finally");
 		}
