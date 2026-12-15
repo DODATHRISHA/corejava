@@ -3,7 +3,7 @@ package collections;
 import java.util.ArrayList;
 import java.util.List;
 
-public class MIissingnum {
+public class Missingnum {
 
 	public static void main(String[] args) {
 		List<Integer> num = new ArrayList<>();
